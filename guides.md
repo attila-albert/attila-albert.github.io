@@ -13,6 +13,10 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 - [Your first week with an AI coding agent: a day-by-day plan](first-week-with-a-coding-agent.html)
 - [Memory for AI coding agents: what to save and what to forget](./)
 - [How to split a big feature into agent-sized tasks](agent-sized-tasks.html)
+- [Choosing an AI subscription for coding in 2026](choosing-an-ai-subscription-for-coding.html)
+- [Writing a CLAUDE.md or AGENTS.md that agents actually follow](writing-agent-instructions.html)
+- [When local AI models are enough for coding, and when they are not](when-local-models-are-enough.html)
+- [AI coding on Windows and Linux, not just the Mac](ai-coding-on-windows-and-linux.html)
 
 ## Working day to day
 
@@ -20,6 +24,15 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 - [How to review an AI agent's diff in five minutes](reading-ai-diffs.html)
 - [Good commit messages when an AI writes the code](ai-commit-messages.html)
 - [Hitting your AI plan's usage limit mid-task: how to avoid it](usage-limits-and-ai-coding.html)
+- [Plan first, build second: getting AI agents to think before they code](planning-before-building-with-ai.html)
+- [How to ask an AI agent for a UI change and get exactly that change](asking-ai-for-ui-changes.html)
+- [Building with a live preview next to your AI agent](live-preview-workflow.html)
+- [Checkpoints and undo with AI coding agents](checkpoints-and-undo-with-ai-agents.html)
+- [Fixing bugs with AI agents: cause first, then the fix](fixing-bugs-with-ai-agents.html)
+- [Refactoring with AI agents: small steps, same behaviour](refactoring-with-ai-agents.html)
+- [How to test code an AI agent wrote](testing-ai-written-code.html)
+- [Updating dependencies with an AI agent](dependency-updates-with-ai.html)
+- [Keeping an eye on your AI agents from your phone](agents-from-your-phone.html)
 
 ## Shipping
 
@@ -28,5 +41,6 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 - [The one-page brief that gets an AI to build a decent landing page](landing-page-brief-for-ai.html)
 - [Error messages in AI-built apps: short, human, useful](error-messages-ai-apps.html)
 - [AI-built apps on mobile](ai-built-apps-on-mobile.html)
+- [Pricing a small SaaS you built with AI](pricing-a-small-saas.html)
 
 *Written by Attila Albert, maker of [Ninja Builder](https://ninjabuilder.app).*
