@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [An AI code editor for nginx configs: let the agent write the server blocks, and make nginx -t the judge before anything reloads](ai-code-editor-nginx-config-nginx-t.html)
 - [How to use Claude Code to review a teammate's pull request locally, without touching your own branch](how-to-use-claude-code-review-a-teammates-pull-request.html)
 - [Claude Code MCP for Sentry: let the agent read your production errors, scoped to one project](claude-code-mcp-sentry-production-errors.html)
 - [An AI code editor for Ansible playbooks: let the agent write the tasks, and let ansible-lint and check mode judge them](ai-code-editor-ansible-lint-check-mode.html)
