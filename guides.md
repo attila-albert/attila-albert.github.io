@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [After you install Claude Code: updates, release channels, pinning a version and a clean uninstall](update-pin-uninstall-claude-code.html)
 - [Install Claude Code behind a corporate proxy](claude-code-corporate-proxy.html)
 - [Host an AI-built website free on GitHub Pages with your own domain](github-pages-custom-domain.html)
 - [Claude CLI cheat sheet: flags and slash commands](claude-cli-cheat-sheet.html)
