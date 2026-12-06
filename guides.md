@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code when Python says "ModuleNotFoundError" for a package you just installed](how-to-use-claude-code-python-modulenotfounderror-wrong-interpreter.html)
 - [Let an AI code editor write your HAProxy config, then prove it with haproxy -c](ai-code-editor-haproxy-config-check.html)
 - [How to use Claude Code with a justfile: one list of project commands for you and the agent](how-to-use-claude-code-justfile-task-runner.html)
 - [Let an AI code editor write your Caddyfile, then check it with caddy fmt and caddy validate](ai-code-editor-caddyfile-caddy-validate.html)
