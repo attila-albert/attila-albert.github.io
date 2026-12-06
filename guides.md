@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code to debug a Docker container that exits right after it starts](how-to-use-claude-code-container-exits-immediately.html)
 - [Let an AI code editor write your OpenAPI file, then make Spectral check it](ai-code-editor-openapi-spec-spectral-lint.html)
 - [How to use Claude Code to get an app ready for translation, without breaking every screen](how-to-use-claude-code-prepare-app-for-translation.html)
 - [An AI code editor can write your docker-compose.yml: make it prove the services start in the right order](ai-code-editor-docker-compose-healthchecks.html)
