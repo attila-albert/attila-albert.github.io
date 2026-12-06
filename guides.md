@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code to review a teammate's pull request locally, without touching your own branch](how-to-use-claude-code-review-a-teammates-pull-request.html)
 - [Claude Code MCP for Sentry: let the agent read your production errors, scoped to one project](claude-code-mcp-sentry-production-errors.html)
 - [An AI code editor for Ansible playbooks: let the agent write the tasks, and let ansible-lint and check mode judge them](ai-code-editor-ansible-lint-check-mode.html)
 - [The best AI for coding schedules and time zones is one that tests the clock change: a routine with Python's zoneinfo](best-ai-for-coding-time-zones-dst-zoneinfo.html)
