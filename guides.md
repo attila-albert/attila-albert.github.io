@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code to turn "we have backups" into a Postgres restore drill that proves it](how-to-use-claude-code-postgres-backup-restore-drill.html)
 - [An AI code editor for SQL files: let the agent write the query, let SQLFluff hold it to your dialect](ai-code-editor-sql-migrations-sqlfluff.html)
 - [How to use Claude Code to add webhook signature checks that actually verify something](how-to-use-claude-code-webhook-signature-verification.html)
 - [An AI code editor for systemd units: let the agent write the service, let systemd-analyze check it](ai-code-editor-systemd-units-systemd-analyze.html)
