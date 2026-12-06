@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [A Claude Code IDE without the IDE: a working setup for the desktop app's Code tab](claude-code-ide-desktop-app-code-tab.html)
 - [An AI code editor that keeps working after you close the laptop: Claude Code cloud sessions with --cloud and --teleport](ai-code-editor-cloud-sessions-cloud-teleport.html)
 - [Built a website with AI? Add a second language without confusing Google: a step-by-step hreflang guide](build-website-with-ai-second-language-hreflang.html)
 - [A Cursor alternative that still lets you accept AI edits one change at a time](cursor-alternative-review-ai-edits-per-change.html)
