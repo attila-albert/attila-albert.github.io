@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code to hunt a Node.js memory leak: reproduce, snapshot, compare, prove](how-to-use-claude-code-node-memory-leak.html)
 - [An AI code editor for nginx configs: let the agent write the server blocks, and make nginx -t the judge before anything reloads](ai-code-editor-nginx-config-nginx-t.html)
 - [How to use Claude Code to review a teammate's pull request locally, without touching your own branch](how-to-use-claude-code-review-a-teammates-pull-request.html)
 - [Claude Code MCP for Sentry: let the agent read your production errors, scoped to one project](claude-code-mcp-sentry-production-errors.html)
