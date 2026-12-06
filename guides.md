@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [An AI code editor for SQL files: let the agent write the query, let SQLFluff hold it to your dialect](ai-code-editor-sql-migrations-sqlfluff.html)
 - [How to use Claude Code to add webhook signature checks that actually verify something](how-to-use-claude-code-webhook-signature-verification.html)
 - [An AI code editor for systemd units: let the agent write the service, let systemd-analyze check it](ai-code-editor-systemd-units-systemd-analyze.html)
 - [How to use Claude Code to hunt a Node.js memory leak: reproduce, snapshot, compare, prove](how-to-use-claude-code-node-memory-leak.html)
