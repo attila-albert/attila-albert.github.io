@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [A Claude Code IDE setup for Neovim: claudecode.nvim, diffs you accept with :w, and the fixes when it won't connect](claude-code-ide-neovim-claudecode-nvim.html)
 - [You installed Claude Code. Now sign in with the right account: subscriptions, Console, cloud and tokens, and which one wins](install-claude-code-sign-in-which-account.html)
 - [Vibe coding a flashcard app that remembers what you got wrong: a first project, and the "due today" bug that hides until evening](vibe-coding-flashcard-app-spaced-repetition.html)
 - [What is Claude Code reading before you type anything? The start-up context, measured with /context, and how to trim it](what-is-claude-code-reading-before-you-type.html)
