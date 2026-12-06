@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [A Cursor alternative that still lets you accept AI edits one change at a time](cursor-alternative-review-ai-edits-per-change.html)
 - [Claude Code MCP without the context bloat: tool search, output limits and alwaysLoad, explained](claude-code-mcp-context-cost-tool-search.html)
 - [How to use Claude Code in long sessions: what survives /compact, and when to /clear instead](how-to-use-claude-code-compaction.html)
 - [Claude CLI on a remote server: sign in over SSH, keep sessions alive with tmux, and stay logged in](claude-cli-remote-server-ssh-tmux.html)
