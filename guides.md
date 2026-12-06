@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Built a website with AI? Make your links look right when people share them: an Open Graph pass in five prompts](build-website-with-ai-open-graph-share-cards.html)
 - [Vibe coding a personal budget tracker that keeps your data in the browser, and doesn't lose it](vibe-coding-budget-tracker-localstorage.html)
 - [A Claude Code IDE without the IDE: a working setup for the desktop app's Code tab](claude-code-ide-desktop-app-code-tab.html)
 - [An AI code editor that keeps working after you close the laptop: Claude Code cloud sessions with --cloud and --teleport](ai-code-editor-cloud-sessions-cloud-teleport.html)
