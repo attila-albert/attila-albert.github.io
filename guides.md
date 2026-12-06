@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Built a website with AI? Get the favicon right for browser tabs, phones and Google results](build-website-with-ai-favicon-and-app-icons.html)
 - [Vibe coding a Telegram bot: a first project that runs on your laptop, keeps its token secret, and doesn't answer twice](vibe-coding-telegram-bot-first-project.html)
 - [Vibe coding a photo-renaming script: a first Python project with a dry run, an undo file and no lost pictures](vibe-coding-photo-renamer-python-script.html)
 - [Built a website with AI? Make your links look right when people share them: an Open Graph pass in five prompts](build-website-with-ai-open-graph-share-cards.html)
