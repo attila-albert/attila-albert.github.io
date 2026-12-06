@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code with a justfile: one list of project commands for you and the agent](how-to-use-claude-code-justfile-task-runner.html)
 - [Let an AI code editor write your Caddyfile, then check it with caddy fmt and caddy validate](ai-code-editor-caddyfile-caddy-validate.html)
 - [How to use Claude Code to debug a Docker container that exits right after it starts](how-to-use-claude-code-container-exits-immediately.html)
 - [Let an AI code editor write your OpenAPI file, then make Spectral check it](ai-code-editor-openapi-spec-spectral-lint.html)
