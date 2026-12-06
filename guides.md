@@ -10,6 +10,8 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Claude CLI cheat sheet: flags and slash commands](claude-cli-cheat-sheet.html)
+- [Claude Code on Windows: error-message lookup table](claude-code-windows-errors.html)
 - [Your first week with an AI coding agent: a day-by-day plan](first-week-with-a-coding-agent.html)
 - [Memory for AI coding agents: what to save and what to forget](./)
 - [How to split a big feature into agent-sized tasks](agent-sized-tasks.html)
