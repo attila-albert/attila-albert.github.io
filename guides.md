@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code in long sessions: what survives /compact, and when to /clear instead](how-to-use-claude-code-compaction.html)
 - [Claude CLI on a remote server: sign in over SSH, keep sessions alive with tmux, and stay logged in](claude-cli-remote-server-ssh-tmux.html)
 - [Gemini CLI vs Claude Code custom commands: port your TOML commands to skills](gemini-cli-commands-to-claude-code-skills.html)
 - [How to use Claude Code's status line: see model, context and cost at a glance](claude-code-status-line.html)
