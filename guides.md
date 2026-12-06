@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Claude Code MCP for Sentry: let the agent read your production errors, scoped to one project](claude-code-mcp-sentry-production-errors.html)
 - [An AI code editor for Ansible playbooks: let the agent write the tasks, and let ansible-lint and check mode judge them](ai-code-editor-ansible-lint-check-mode.html)
 - [The best AI for coding schedules and time zones is one that tests the clock change: a routine with Python's zoneinfo](best-ai-for-coding-time-zones-dst-zoneinfo.html)
 - [An AI code editor for Kubernetes manifests: let the agent write the YAML, and let kubeconform judge it](ai-code-editor-kubernetes-manifests-kubeconform.html)
