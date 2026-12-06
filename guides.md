@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [The best AI for coding schedules and time zones is one that tests the clock change: a routine with Python's zoneinfo](best-ai-for-coding-time-zones-dst-zoneinfo.html)
 - [An AI code editor for Kubernetes manifests: let the agent write the YAML, and let kubeconform judge it](ai-code-editor-kubernetes-manifests-kubeconform.html)
 - [AI coding tools and dependency upgrades: one package, one major version, one commit at a time](ai-coding-tools-dependency-upgrades-npm.html)
 - [A Claude Code IDE setup for Neovim: claudecode.nvim, diffs you accept with :w, and the fixes when it won't connect](claude-code-ide-neovim-claudecode-nvim.html)
