@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Your AI code editor added it to .gitignore, and Git still tracks it: fix ignore rules step by step](ai-code-editor-gitignore-not-ignoring-tracked-files.html)
 - [Let an AI code editor write your YAML, then catch the "Norway problem" with yamllint](ai-code-editor-yaml-gotchas-yamllint.html)
 - [How to use Claude Code when Python says "ModuleNotFoundError" for a package you just installed](how-to-use-claude-code-python-modulenotfounderror-wrong-interpreter.html)
 - [Let an AI code editor write your HAProxy config, then prove it with haproxy -c](ai-code-editor-haproxy-config-check.html)
