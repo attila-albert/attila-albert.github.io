@@ -10,6 +10,8 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Install Claude Code behind a corporate proxy](claude-code-corporate-proxy.html)
+- [Host an AI-built website free on GitHub Pages with your own domain](github-pages-custom-domain.html)
 - [Claude CLI cheat sheet: flags and slash commands](claude-cli-cheat-sheet.html)
 - [Claude Code on Windows: error-message lookup table](claude-code-windows-errors.html)
 - [Your first week with an AI coding agent: a day-by-day plan](first-week-with-a-coding-agent.html)
