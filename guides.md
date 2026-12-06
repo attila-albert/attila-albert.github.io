@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Vibe coding a Telegram bot: a first project that runs on your laptop, keeps its token secret, and doesn't answer twice](vibe-coding-telegram-bot-first-project.html)
 - [Vibe coding a photo-renaming script: a first Python project with a dry run, an undo file and no lost pictures](vibe-coding-photo-renamer-python-script.html)
 - [Built a website with AI? Make your links look right when people share them: an Open Graph pass in five prompts](build-website-with-ai-open-graph-share-cards.html)
 - [Vibe coding a personal budget tracker that keeps your data in the browser, and doesn't lose it](vibe-coding-budget-tracker-localstorage.html)
