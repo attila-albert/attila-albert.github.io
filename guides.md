@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code to get an app ready for translation, without breaking every screen](how-to-use-claude-code-prepare-app-for-translation.html)
 - [An AI code editor can write your docker-compose.yml: make it prove the services start in the right order](ai-code-editor-docker-compose-healthchecks.html)
 - [How to use Claude Code to fix a CORS error without opening your API to every website](how-to-use-claude-code-fix-a-cors-error.html)
 - [An AI code editor can write your Prometheus alerts: make promtool prove they fire](ai-code-editor-prometheus-alerts-promtool.html)
