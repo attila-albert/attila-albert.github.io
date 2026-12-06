@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Gemini CLI vs Claude Code custom commands: port your TOML commands to skills](gemini-cli-commands-to-claude-code-skills.html)
 - [How to use Claude Code's status line: see model, context and cost at a glance](claude-code-status-line.html)
 - [Claude CLI sessions: continue, resume, name, branch and fork without losing work](claude-cli-sessions-resume-branch-fork.html)
 - [After you install Claude Code: updates, release channels, pinning a version and a clean uninstall](update-pin-uninstall-claude-code.html)
