@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [An AI code editor for Terraform: let the agent write and plan infrastructure changes, and keep apply for yourself](ai-code-editor-terraform-plan-before-apply.html)
 - [Vibe coding a website uptime checker that pings you on Discord: a first project that alerts once, not fifty times](vibe-coding-uptime-checker-discord-alerts.html)
 - [Built a website with AI? Get the favicon right for browser tabs, phones and Google results](build-website-with-ai-favicon-and-app-icons.html)
 - [Vibe coding a Telegram bot: a first project that runs on your laptop, keeps its token secret, and doesn't answer twice](vibe-coding-telegram-bot-first-project.html)
