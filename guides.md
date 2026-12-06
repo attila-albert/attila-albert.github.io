@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [An AI code editor for Kubernetes manifests: let the agent write the YAML, and let kubeconform judge it](ai-code-editor-kubernetes-manifests-kubeconform.html)
 - [AI coding tools and dependency upgrades: one package, one major version, one commit at a time](ai-coding-tools-dependency-upgrades-npm.html)
 - [A Claude Code IDE setup for Neovim: claudecode.nvim, diffs you accept with :w, and the fixes when it won't connect](claude-code-ide-neovim-claudecode-nvim.html)
 - [You installed Claude Code. Now sign in with the right account: subscriptions, Console, cloud and tokens, and which one wins](install-claude-code-sign-in-which-account.html)
