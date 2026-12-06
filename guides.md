@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [You installed Claude Code. Now sign in with the right account: subscriptions, Console, cloud and tokens, and which one wins](install-claude-code-sign-in-which-account.html)
 - [Vibe coding a flashcard app that remembers what you got wrong: a first project, and the "due today" bug that hides until evening](vibe-coding-flashcard-app-spaced-repetition.html)
 - [What is Claude Code reading before you type anything? The start-up context, measured with /context, and how to trim it](what-is-claude-code-reading-before-you-type.html)
 - [Vibe coding a Pomodoro timer in one HTML file: a first project, and the background-tab bug almost everyone ships](vibe-coding-pomodoro-timer-background-tab.html)
