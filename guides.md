@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [What is Claude Code reading before you type anything? The start-up context, measured with /context, and how to trim it](what-is-claude-code-reading-before-you-type.html)
 - [Vibe coding a Pomodoro timer in one HTML file: a first project, and the background-tab bug almost everyone ships](vibe-coding-pomodoro-timer-background-tab.html)
 - [An AI code editor for Terraform: let the agent write and plan infrastructure changes, and keep apply for yourself](ai-code-editor-terraform-plan-before-apply.html)
 - [Vibe coding a website uptime checker that pings you on Discord: a first project that alerts once, not fifty times](vibe-coding-uptime-checker-discord-alerts.html)
