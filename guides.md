@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Built a website with AI? Add a second language without confusing Google: a step-by-step hreflang guide](build-website-with-ai-second-language-hreflang.html)
 - [A Cursor alternative that still lets you accept AI edits one change at a time](cursor-alternative-review-ai-edits-per-change.html)
 - [Claude Code MCP without the context bloat: tool search, output limits and alwaysLoad, explained](claude-code-mcp-context-cost-tool-search.html)
 - [How to use Claude Code in long sessions: what survives /compact, and when to /clear instead](how-to-use-claude-code-compaction.html)
