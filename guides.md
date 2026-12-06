@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [An AI code editor can write your Prometheus alerts: make promtool prove they fire](ai-code-editor-prometheus-alerts-promtool.html)
 - [How to use Claude Code to turn "we have backups" into a Postgres restore drill that proves it](how-to-use-claude-code-postgres-backup-restore-drill.html)
 - [An AI code editor for SQL files: let the agent write the query, let SQLFluff hold it to your dialect](ai-code-editor-sql-migrations-sqlfluff.html)
 - [How to use Claude Code to add webhook signature checks that actually verify something](how-to-use-claude-code-webhook-signature-verification.html)
