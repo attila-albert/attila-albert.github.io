@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Your AI code editor wrote a .env file and the value comes out wrong: fix quotes, spaces, # and multi-line keys](ai-code-editor-env-file-quotes-spaces-hash-multiline-values.html)
 - [How to use Claude Code when Git says "You are in 'detached HEAD' state": keep the commits and get back on a branch](how-to-use-claude-code-detached-head-commits-lost.html)
 - [Your AI code editor left a trailing comma and npm says "Unexpected token": fix JSON vs JSONC config files](ai-code-editor-json-trailing-commas-comments-unexpected-token.html)
 - [How to use Claude Code to connect a local project to a new GitHub repo when Git says "refusing to merge unrelated histories"](how-to-use-claude-code-refusing-to-merge-unrelated-histories.html)
