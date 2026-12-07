@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code when it scaffolds an app inside your repo: fix "warning: adding embedded git repository" and the empty grey folder on GitHub](how-to-use-claude-code-warning-adding-embedded-git-repository.html)
 - [Your AI code editor mixed old and new ESLint configs: fix "couldn't find an eslint.config.js" and rules that never run](ai-code-editor-eslint-flat-config-eslintrc-ignored.html)
 - [How to use Claude Code when the agent committed something you don't want: git revert, reset or amend, and which one is safe](how-to-use-claude-code-undo-a-commit-revert-vs-reset.html)
 - [Your AI code editor broke a TOML file: fix "cannot declare twice", misplaced keys and quoting in pyproject.toml and friends](ai-code-editor-toml-errors-pyproject-netlify-cannot-declare-twice.html)
