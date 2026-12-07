@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Your AI code editor commits straight past the pre-commit hook: why Husky and lint-staged don't run, and how to make them](ai-code-editor-husky-pre-commit-hook-not-running.html)
 - [How to use Claude Code when "Your branch and 'origin/main' have diverged": choose merge, rebase or reset without losing anyone's work](how-to-use-claude-code-your-branch-and-origin-have-diverged.html)
 - [Your AI code editor shows TypeScript errors that `tsc` doesn't (or the other way round): line up versions, tsconfigs and the agent's check](ai-code-editor-typescript-errors-in-editor-but-tsc-passes.html)
 - [How to use Claude Code when it scaffolds an app inside your repo: fix "warning: adding embedded git repository" and the empty grey folder on GitHub](how-to-use-claude-code-warning-adding-embedded-git-repository.html)
