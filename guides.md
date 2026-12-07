@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code when Git says "You are in 'detached HEAD' state": keep the commits and get back on a branch](how-to-use-claude-code-detached-head-commits-lost.html)
 - [Your AI code editor left a trailing comma and npm says "Unexpected token": fix JSON vs JSONC config files](ai-code-editor-json-trailing-commas-comments-unexpected-token.html)
 - [How to use Claude Code to connect a local project to a new GitHub repo when Git says "refusing to merge unrelated histories"](how-to-use-claude-code-refusing-to-merge-unrelated-histories.html)
 - [Your AI code editor wrote a Makefile and make says "missing separator": fix tabs, .PHONY and shell quirks](ai-code-editor-makefile-missing-separator-tabs.html)
