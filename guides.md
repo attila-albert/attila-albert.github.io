@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Your AI code editor wrote a Makefile and make says "missing separator": fix tabs, .PHONY and shell quirks](ai-code-editor-makefile-missing-separator-tabs.html)
 - [How to use Claude Code when "@/lib/db" works in the editor but fails at runtime: fix TypeScript path aliases](how-to-use-claude-code-typescript-path-aliases-cannot-find-module.html)
 - [Your AI code editor added it to .gitignore, and Git still tracks it: fix ignore rules step by step](ai-code-editor-gitignore-not-ignoring-tracked-files.html)
 - [Let an AI code editor write your YAML, then catch the "Norway problem" with yamllint](ai-code-editor-yaml-gotchas-yamllint.html)
