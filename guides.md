@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code when pip says "externally-managed-environment": virtual environments, pipx and the flag to avoid](how-to-use-claude-code-pip-externally-managed-environment.html)
 - [Your AI code editor added an environment variable and Vite says it's undefined: prefixes, restarts, modes and build-time values](ai-code-editor-vite-import-meta-env-undefined.html)
 - [How to use Claude Code when your commits show the wrong name or email: fix the Git identity, the old commits and the missing GitHub avatar](how-to-use-claude-code-commits-show-wrong-author-email.html)
 - [Your AI code editor commits straight past the pre-commit hook: why Husky and lint-staged don't run, and how to make them](ai-code-editor-husky-pre-commit-hook-not-running.html)
