@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code when your commits show the wrong name or email: fix the Git identity, the old commits and the missing GitHub avatar](how-to-use-claude-code-commits-show-wrong-author-email.html)
 - [Your AI code editor commits straight past the pre-commit hook: why Husky and lint-staged don't run, and how to make them](ai-code-editor-husky-pre-commit-hook-not-running.html)
 - [How to use Claude Code when "Your branch and 'origin/main' have diverged": choose merge, rebase or reset without losing anyone's work](how-to-use-claude-code-your-branch-and-origin-have-diverged.html)
 - [Your AI code editor shows TypeScript errors that `tsc` doesn't (or the other way round): line up versions, tsconfigs and the agent's check](ai-code-editor-typescript-errors-in-editor-but-tsc-passes.html)
