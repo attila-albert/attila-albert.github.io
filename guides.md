@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [Your AI code editor shows TypeScript errors that `tsc` doesn't (or the other way round): line up versions, tsconfigs and the agent's check](ai-code-editor-typescript-errors-in-editor-but-tsc-passes.html)
 - [How to use Claude Code when it scaffolds an app inside your repo: fix "warning: adding embedded git repository" and the empty grey folder on GitHub](how-to-use-claude-code-warning-adding-embedded-git-repository.html)
 - [Your AI code editor mixed old and new ESLint configs: fix "couldn't find an eslint.config.js" and rules that never run](ai-code-editor-eslint-flat-config-eslintrc-ignored.html)
 - [How to use Claude Code when the agent committed something you don't want: git revert, reset or amend, and which one is safe](how-to-use-claude-code-undo-a-commit-revert-vs-reset.html)
