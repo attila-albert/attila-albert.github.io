@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code when the agent committed something you don't want: git revert, reset or amend, and which one is safe](how-to-use-claude-code-undo-a-commit-revert-vs-reset.html)
 - [Your AI code editor broke a TOML file: fix "cannot declare twice", misplaced keys and quoting in pyproject.toml and friends](ai-code-editor-toml-errors-pyproject-netlify-cannot-declare-twice.html)
 - [How to use Claude Code with git stash: get back changes that "disappeared" and stop the agent hiding work](how-to-use-claude-code-git-stash-changes-disappeared.html)
 - [Your AI code editor wrote a .env file and the value comes out wrong: fix quotes, spaces, # and multi-line keys](ai-code-editor-env-file-quotes-spaces-hash-multiline-values.html)
