@@ -10,6 +10,7 @@ Short, practical notes from building [Ninja Builder](https://ninjabuilder.app), 
 
 ## Getting started
 
+- [How to use Claude Code to connect a local project to a new GitHub repo when Git says "refusing to merge unrelated histories"](how-to-use-claude-code-refusing-to-merge-unrelated-histories.html)
 - [Your AI code editor wrote a Makefile and make says "missing separator": fix tabs, .PHONY and shell quirks](ai-code-editor-makefile-missing-separator-tabs.html)
 - [How to use Claude Code when "@/lib/db" works in the editor but fails at runtime: fix TypeScript path aliases](how-to-use-claude-code-typescript-path-aliases-cannot-find-module.html)
 - [Your AI code editor added it to .gitignore, and Git still tracks it: fix ignore rules step by step](ai-code-editor-gitignore-not-ignoring-tracked-files.html)
